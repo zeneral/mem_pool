@@ -20,9 +20,9 @@ This allocator uses an embedded free list and provides O(1) allocation and deall
 
 #API
 
-`Pool * init_pool(int16_t chunk_num, int16_t chunk_size);`
-`void * palloc(Pool *p);`
-`void pfree(Pool *p, void *n);`
+`Pool * init_pool(int16_t chunk_num, int16_t chunk_size);`\
+`void * palloc(Pool *p);`\
+`void pfree(Pool *p, void *n);`\
 `void destroy_pool(Pool *p);`
 
 ### Debug Mode
